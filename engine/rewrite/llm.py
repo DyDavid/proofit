@@ -81,12 +81,13 @@ def call_structured(
     from google.genai import errors, types
 
     client = _get_client()
+    model = get_model()
 
     thinking_config = None
     try:
         from engine.gemini_client import _build_thinking_config
 
-        thinking_config = _build_thinking_config(types, thinking_budget=0)
+        thinking_config = _build_thinking_config(types, thinking_budget=0, model_name=model)
     except Exception:
         pass
 
@@ -102,7 +103,7 @@ def call_structured(
 
     config = types.GenerateContentConfig(**config_kwargs)
     try:
-        response = client.models.generate_content(model=get_model(), contents=user, config=config)
+        response = client.models.generate_content(model=model, contents=user, config=config)
     except errors.APIError as err:
         err_str = str(err).lower()
         if getattr(err, "code", None) == 429 or "429" in err_str or "resource_exhausted" in err_str or "quota" in err_str:

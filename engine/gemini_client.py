@@ -34,8 +34,10 @@ FALLBACK_MODELS = [
     "gemini-3.1-flash-lite",
 ]
 
-# Map legacy / rate-limited endpoint aliases to live high-capacity models
+# Map legacy / rate-limited endpoint aliases and shorthand names to live models
 _MODEL_MAP = {
+    "hydrogen": "gemini-4-hydrogen",
+    "gemini-4-hydrogen": "gemini-4-hydrogen",
     "gemini-3.6-flash": "gemini-3.1-flash-lite",
     "gemini-3.5-flash-lite": "gemini-3.1-flash-lite",
     "gemini-2.5-flash-lite": "gemini-3.1-flash-lite",
@@ -55,7 +57,7 @@ def get_gemini_api_key() -> str | None:
 
 def get_default_gemini_model() -> str:
     """Retrieve default preferred Gemini model name."""
-    return os.getenv("GEMINI_MODEL", "gemini-3.1-flash-lite")
+    return os.getenv("GEMINI_MODEL", "gemini-4-hydrogen")
 
 
 def get_extract_model() -> str:
@@ -68,41 +70,81 @@ def get_analysis_model() -> str:
     return os.getenv("GEMINI_ANALYSIS_MODEL") or get_default_gemini_model()
 
 
-def _build_thinking_config(types_module: Any, thinking_budget: int | None = None) -> Any | None:
+def _is_gemini_4_model(model_name: str | None) -> bool:
+    """Return True for Gemini 4 models (e.g. gemini-4-hydrogen), which use thinking_level."""
+    if not model_name:
+        return False
+    normalized = model_name.strip().lower()
+    return normalized.startswith("gemini-4") or normalized.startswith("models/gemini-4")
+
+
+def _resolve_thinking_level(types_module: Any, level_name: str) -> Any:
+    """Resolve ThinkingLevel enum value when present, else pass the string literal."""
+    enum_cls = getattr(types_module, "ThinkingLevel", None)
+    if enum_cls is not None and hasattr(enum_cls, level_name):
+        return getattr(enum_cls, level_name)
+    return level_name
+
+
+def _build_thinking_config(
+    types_module: Any,
+    thinking_budget: int | None = None,
+    model_name: str | None = None,
+) -> Any | None:
     """Build ThinkingConfig respecting thinking_level or budget from env or argument.
 
     Supports:
-    - GEMINI_THINKING_LEVEL=low|minimal|medium|high
+    - GEMINI_THINKING_LEVEL=low|minimal|medium|high|xhigh
     - GEMINI_THINKING_BUDGET=<tokens>
+
+    Gemini 4 models reject `thinking_budget` and `MINIMAL` with HTTP 400, so for
+    those models `thinking_budget=0` and `MINIMAL` map to `LOW` and no
+    `thinking_budget` is sent.
     """
     env_level = (os.getenv("GEMINI_THINKING_LEVEL") or "").strip().upper()
     env_budget = os.getenv("GEMINI_THINKING_BUDGET")
-
-    kwargs: dict[str, Any] = {}
-
-    if env_level and hasattr(types_module, "ThinkingLevel"):
-        level_map = {
-            "MINIMAL": types_module.ThinkingLevel.MINIMAL,
-            "LOW": types_module.ThinkingLevel.LOW,
-            "MEDIUM": types_module.ThinkingLevel.MEDIUM,
-            "HIGH": types_module.ThinkingLevel.HIGH,
-        }
-        if env_level in level_map:
-            kwargs["thinking_level"] = level_map[env_level]
 
     eff_budget = thinking_budget
     if env_budget:
         with contextlib.suppress(ValueError):
             eff_budget = int(env_budget.strip())
 
-    # If thinking_level was set, do not pass conflicting budget unless explicitly given
-    if eff_budget is not None and eff_budget > 0:
-        kwargs["thinking_budget"] = eff_budget
-    elif eff_budget == 0 and "thinking_level" not in kwargs:
-        kwargs["thinking_budget"] = 0
+    kwargs: dict[str, Any] = {}
+
+    if _is_gemini_4_model(model_name):
+        if env_level == "MINIMAL":
+            target_level: str | None = "LOW"
+        elif env_level in {"LOW", "MEDIUM", "HIGH", "XHIGH"}:
+            target_level = env_level
+        elif eff_budget == 0:
+            target_level = "LOW"
+        else:
+            target_level = None
+
+        if target_level:
+            kwargs["thinking_level"] = _resolve_thinking_level(types_module, target_level)
+    else:
+        if env_level in {"MINIMAL", "LOW", "MEDIUM", "HIGH", "XHIGH"} and hasattr(
+            types_module, "ThinkingLevel"
+        ):
+            resolved = getattr(types_module.ThinkingLevel, env_level, None)
+            if resolved is not None:
+                kwargs["thinking_level"] = resolved
+
+        # If thinking_level was set, do not pass conflicting budget unless explicitly given
+        if eff_budget is not None and eff_budget > 0:
+            kwargs["thinking_budget"] = eff_budget
+        elif eff_budget == 0 and "thinking_level" not in kwargs:
+            kwargs["thinking_budget"] = 0
 
     if kwargs:
-        return types_module.ThinkingConfig(**kwargs)
+        try:
+            return types_module.ThinkingConfig(**kwargs)
+        except Exception:
+            if kwargs.get("thinking_level") == "XHIGH" and hasattr(types_module, "ThinkingLevel"):
+                kwargs["thinking_level"] = types_module.ThinkingLevel.HIGH
+                return types_module.ThinkingConfig(**kwargs)
+            raise
     return None
 
 
@@ -148,7 +190,9 @@ def generate_structured_json(  # noqa: UP047
                     }
                     if system_instruction:
                         config["system_instruction"] = system_instruction
-                    thinking_cfg = _build_thinking_config(types, thinking_budget)
+                    thinking_cfg = _build_thinking_config(
+                        types, thinking_budget, model_name=target_model
+                    )
                     if thinking_cfg is not None:
                         config["thinking_config"] = thinking_cfg
 
@@ -222,7 +266,9 @@ def generate_gemini_text(
                         config["response_mime_type"] = "application/json"
                     if system_instruction:
                         config["system_instruction"] = system_instruction
-                    thinking_cfg = _build_thinking_config(types, thinking_budget)
+                    thinking_cfg = _build_thinking_config(
+                        types, thinking_budget, model_name=target_model
+                    )
                     if thinking_cfg is not None:
                         config["thinking_config"] = thinking_cfg
 

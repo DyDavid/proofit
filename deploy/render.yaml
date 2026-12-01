@@ -64,7 +64,7 @@ services:
       - key: GEMINI_API_KEY
         sync: false
       - key: GEMINI_MODEL
-        value: gemini-3.1-flash-lite
+        value: gemini-4-hydrogen
       - key: SUPABASE_URL
         sync: false
       # Service-role key: full database access. It is safe here ONLY because it

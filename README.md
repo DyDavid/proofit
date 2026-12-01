@@ -18,7 +18,7 @@ AUPP Final Year Project, 2026.
 | Frontend | Next.js 15 (App Router) · React 19 · TypeScript (strict) · Tailwind CSS 4 — **English only** |
 | API | FastAPI · pydantic-settings · `BackgroundTasks` for async analyses |
 | Engine | Importable Python package (`engine/`) · Pydantic v2 schema |
-| LLM | Google Gemini via `google-genai` (default model `gemini-3.1-flash-lite`; embeddings `gemini-embedding-001`, 768-d) |
+| LLM | Google Gemini via `google-genai` (default model `gemini-4-hydrogen`; embeddings `gemini-embedding-001`, 768-d) |
 | Baseline | Hand-rolled TF-IDF cosine keyword matcher (`engine/match/baseline.py`) |
 | Parsing | `pdfminer.six` (PDF) · `python-docx` (DOCX) · `httpx` (URL fetch) |
 | Storage | Supabase (PostgreSQL + pgvector) when configured, in-memory fallback otherwise |
@@ -78,7 +78,7 @@ All variables are documented in [`.env.example`](.env.example).
 |---|---|
 | `ENGINE_MODE` | `mock` (default) returns golden fixtures after `MOCK_DELAY_SECONDS`; `live` calls Gemini |
 | `GEMINI_API_KEY` | Required for `live`, and for F5 rewrites in **either** mode |
-| `GEMINI_MODEL` | Default `gemini-3.1-flash-lite` (`GEMINI_EXTRACT_MODEL` / `GEMINI_ANALYSIS_MODEL` override per stage) |
+| `GEMINI_MODEL` | Default `gemini-4-hydrogen` (`GEMINI_EXTRACT_MODEL` / `GEMINI_ANALYSIS_MODEL` override per stage) |
 | `SUPABASE_URL`, `SUPABASE_SERVICE_KEY` | Optional persistence; ignored in mock mode |
 | `MAX_UPLOAD_BYTES` | Resume upload ceiling (default 5 MB) |
 | `NEXT_PUBLIC_API_URL` | Where the Next.js rewrite sends `/api/*` |

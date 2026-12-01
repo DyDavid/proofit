@@ -266,7 +266,7 @@ Tables (`data/supabase_schema.sql`): `resumes`, `jobs`, `analyses`,
 | Frontend | Next.js 15 (App Router, standalone output) · React 19 · TypeScript strict · Tailwind CSS 4 |
 | Backend | Python 3.12 · FastAPI · uvicorn · pydantic v2 / pydantic-settings |
 | LLM | Google Gemini via `google-genai` (legacy `google-generativeai` as fallback SDK) |
-| Default model | `gemini-3.1-flash-lite` (`GEMINI_MODEL`, overridable per stage via `GEMINI_EXTRACT_MODEL`, `GEMINI_ANALYSIS_MODEL`) |
+| Default model | `gemini-4-hydrogen` (`GEMINI_MODEL`, overridable per stage via `GEMINI_EXTRACT_MODEL`, `GEMINI_ANALYSIS_MODEL`) |
 | Embeddings | `gemini-embedding-001`, 768 dims |
 | Database | Supabase (PostgreSQL + pgvector), `supabase-py`; optional |
 | Resume parsing | `pdfminer.six`, `python-docx` |
