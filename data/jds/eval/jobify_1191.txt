@@ -1,0 +1,52 @@
+Job Title: Java Developer
+Location: Doun Penh, Phnom Penh, Cambodia
+Employment Type: Full Time
+Job Level: Medium Level
+Years of Experience: 3 Year +
+Qualification: Bachelor
+Salary: $400 - $1000
+
+Job Details & Key Requirements (Right Sidebar):
+- Category: System Development
+- Industry: Information Technology
+- Qualification: Bachelor
+- Experience: 3 Year +
+- Gender: Male/Female
+- Age: 20-30
+- Language: English — Advanced
+- Required skills: SQL, React, Spring Boot
+
+Job Requirements & Qualifications (Left Side / Main Body):
+• Strong proficiency in  Java (Core Java, Java 8+)
+• Solid understanding of  Object-Oriented Programming (OOP)  principles
+• Experience with frameworks such as  Spring, Spring Boot, or Hibernate
+• Knowledge of  RESTful APIs  and web services
+• Experience with  SQL/NoSQL  databases (MySQL, PostgreSQL, MongoDB, etc.)
+• Familiarity with version control systems (Git)
+• Understanding of  SDLC ,  design patterns, and best practices
+• Good problem-solving and analytical skills.
+Preferred Qualifications
+• Experience with microservices architecture
+• Knowledge of cloud platforms (AWS, Azure, GCP)
+• Familiarity with CI/CD pipelines and DevOps tools
+• Experience with frontend technologies (Angular, React) is a plus
+• Bachelor’s degree in Computer Science, Engineering, or a related field.
+Soft Skills
+• Strong communication and teamwork abilities
+• Ability to work independently and manage time effectively
+• Attention to detail and commitment to quality
+
+Job Responsibilities:
+• Design, develop, test, and maintain Java-based applications
+• Write clean, efficient, and well-documented code
+• Collaborate with cross-functional teams to define, design, and ship new features
+• Troubleshoot, debug, and resolve application issues
+• Optimize application performance, scalability, and security
+• Participate in code reviews and follow best development practices
+• Integrate applications with databases, APIs, and third-party services
+• Stay updated with emerging Java technologies and industry trends.
+
+Benefits:
+•  Competitive salary and benefits
+• Opportunities for professional growth and learning
+• Collaborative and innovative work environment

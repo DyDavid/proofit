@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 import sys
-from enum import Enum
+from enum import StrEnum
 from types import ModuleType, SimpleNamespace
 from typing import Any
 
@@ -12,7 +12,7 @@ from pydantic import BaseModel
 from engine import gemini_client
 
 
-class _FakeThinkingLevel(str, Enum):
+class _FakeThinkingLevel(StrEnum):
     MINIMAL = "MINIMAL"
     LOW = "LOW"
     MEDIUM = "MEDIUM"

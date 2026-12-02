@@ -1,0 +1,31 @@
+Job Title: Java Developer
+Location: Boeng Keng Kang, Phnom Penh, Cambodia
+Employment Type: Full Time
+Job Level: Junior Level
+Years of Experience: 1 Year +
+Qualification: Bachelor
+Salary: $400 - $600
+
+Job Details & Key Requirements (Right Sidebar):
+- Category: Mobile Application Development
+- Industry: Banking & Finance
+- Qualification: Bachelor
+- Experience: 1 Year +
+- Gender: Male/Female
+- Age: 20-30
+- Language: English — Advanced
+- Required skills: Java spring boot, Postgres, Docker
+
+Job Requirements & Qualifications (Left Side / Main Body):
+•  Java spring related works
+• Container technology such docker or kubernetes
+• Postgres DB
+• ability to answer the tech question related to the above tech or proof of work with related tech.
+
+Job Responsibilities:
+• Performing requirement analysis.
+• Developing high-quality and detailed designs.
+• Conducting unit testing using automated unit test frameworks.
+• Identifying risk and conducting mitigation action planning.
+• Conducting configuration of your own work.
+• Reviewing the work of other developers and providing feedback. - Using coding standards and best practices to ensure quality.

@@ -1,0 +1,39 @@
+Job Title: Full Stack Developer (Node.js & Vue.js) 1 to 2 yrs
+Company: SISKH Co., Ltd.
+Location: Phnom Penh #123A, ST. 12BT, Sangkat Boeung Tompun, Khan Meanchey, Phnom Penh, Cambodia
+Employment Type: Full Time
+Job Level: Middle
+Salary: Negotiable
+
+Job Description & Responsibilities:
+We are looking for a motivated and detail-oriented Junior Full Stack Developer to join us. In this role, you will help maintain and scale our POS application, working across the entire stack. You will write clean frontend components using Vue.js and develop robust, reliable backend services using Node.js.
+This is an incredible opportunity to launch a career as a Product Owner.
+Key Responsibilities
+• Feature Development: Build responsive, user-facing features using Vue.js (Vue 3/Composition API) and develop corresponding API endpoints using Node.js (Express or NestJS).
+• Database Management: Assist in writing efficient queries, managing schemas, and maintaining relational databases (such as PostgreSQL).
+• Code Quality & Maintainability: Write clean, reliable, and testable code. We value core engineering principles such as Separation of Concerns (SOC), DRY (Don't Repeat Yourself), and KISS (Keep It Simple & Straightforward).
+• API Integration: Design, implement, and consume secure RESTful APIs, ensuring proper error handling and data validation.
+• System Reliability: Contribute to writing unit/integration tests and assist in monitoring application performance and database health.
+
+Requirements & Qualifications:
+TECHNICAL REQUIREMENTS
+• Frontend: Solid foundational knowledge of JavaScript/TypeScript, HTML5, CSS3, and core Vue.js concepts (state management, component lifecycle, reactivity).
+• Backend: Hands-on experience or academic familiarity with Node.js and asynchronous programming.
+• Databases: Understanding of relational database design, SQL syntax, and basic query optimization (experience with PostgreSQL or similar is a plus).
+• Version Control: Proficiency in Git and standard workflow practices (branching, pull requests, code reviews).
+• Architectural Awareness: A basic understanding of how web applications scale, handle failures, and manage data updates securely.
+SOFT SKILLS & MINDSET
+• Pragmatic Problem Solver: You focus on delivering practical, working software that provides real value, rather than over-engineering simple tasks.
+• Strong Communicator: Ability to explain technical implementations clearly and ask the right questions when requirements are ambiguous.
+• Excellent Command of English: Comfortable to work with international team
+• Production Mindset: You care about what happens after code is shipped—focusing on reliability, error handling, and maintainability.
+Nice-to-Haves
+• Experience in containerization tools like Docker.
+• Familiarity with cloud platforms, particularly AWS services (EC2, S3, RDS).
+• Knowledge of backend validation tools (e.g., Zod, Prisma ORM).
+• An eye for product design and user experience hierarchy.
+Contact Information
+Email: application@siskh.com.kh
+Please submit your application with the subject heading “I’m driven by continuous improvement!”.
+We regret that only shortlisted candidates will be contacted.
+https://kh.linkedin.com/company/siskh

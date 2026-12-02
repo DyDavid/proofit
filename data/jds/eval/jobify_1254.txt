@@ -1,0 +1,35 @@
+Job Title: Java Developer
+Location: Doun Penh, Phnom Penh, Cambodia
+Employment Type: Full Time
+Job Level: Senior Level
+Years of Experience: 3 Year +
+Qualification: Bachelor
+Salary: $1000 - $1300
+
+Job Details & Key Requirements (Right Sidebar):
+- Category: Software Development
+- Industry: Information Technology
+- Qualification: Bachelor
+- Experience: 3 Year +
+- Gender: Male/Female
+- Age: 20-30
+- Language: English — Advanced
+- Required skills: Java Spring, RESTful, SQL, API
+
+Job Requirements & Qualifications (Left Side / Main Body):
+• Positive attitude –  Person should be positive attitude and showing the willingness to learn, and should be a team player
+• Education:  Bachelor’s degree (or equivalent) in computer science, information technology
+• Experience:  At least 2+ years of experience in building software applications using Java, Java Spring, Spring boot, Hibernate, and JDBC , python based platform
+• API Design:  Proven experience in designing and integrating secure, scalable RESTful APIs and Hand on Experience in designing and integrating RESTful APIs.
+• Frontend & Web Basics:  Foundational knowledge of web development using HTML, CSS, and JavaScript. Familiarity with UI tools and libraries such as Bootstrap, jQuery, JSP, JSTL Tags, or Ajax.
+• Databases:  Foundational experience or academic exposure to  Relational Databases and SQL. Familiarity with PostgreSQL, MySQL, or Oracle.
+• Python Knowledge  is really a plus:  Programming level exposure of Python (e.g., for scripting, data manipulation, or complex mathematical calculations on any technical platform).
+
+Job Responsibilities:
+• Feature Development:  Assist in writing clean, maintainable code to build web applications, java application, python based applications and APIs within the Java/Spring ecosystem.
+• Database Operations:  Write and optimize basic SQL queries to handle application data, metadata at a very larger scale.
+• Frontend Assistance:  Help build and maintain responsive user interfaces, ensuring smooth integration with backend services.
+• Troubleshooting:  Collaborate with the team to debug issues, analyze logs, and resolve software bugs.
+• Agile Collaboration:  Participate in daily standups, and utilize task-tracking tools to deliver features on time.
+• Testing & Quality:  Participate in basic testing practices, including writing unit tests and conducting integration tests to ensure code reliability.
+• Documentation and Release preparation:  Prepare documents and produce releases of software components.

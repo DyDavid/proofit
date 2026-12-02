@@ -1,0 +1,56 @@
+Job Title: Full-Stack Developer
+Location: Tuol Kouk, Phnom Penh, Cambodia
+Employment Type: Full Time
+Job Level: Medium Level
+Years of Experience: 2 Year +
+Qualification: Bachelor
+Salary: $400 - $800
+
+Job Details & Key Requirements (Right Sidebar):
+- Category: System Development
+- Industry: Medical & Health
+- Qualification: Bachelor
+- Experience: 2 Year +
+- Gender: Male/Female
+- Age: 20-30
+- Language: English — Native
+- Required skills: API, ReactJs, Javascript
+
+Job Requirements & Qualifications (Left Side / Main Body):
+• Bachelor's degree in Computer Science, Software Engineering, Information Technology, or a related field.
+• Minimum 2 + years of professional experience  in Full Stack Development.
+• Strong experience developing and maintaining production-ready web applications.
+• Solid understanding of frontend and backend development principles.
+• Experience working with database design, API integration, and software architecture.
+• Strong understanding of software development lifecycle (SDLC).
+• Experience working with Agile/Scrum methodologies.
+• Ability to work independently, manage priorities, and take ownership of assigned projects.
+• Good communication, teamwork, and problem-solving skills.
+• Ability to mentor junior developers and collaborate with cross-functional teams.
+• Technical Requirements
+Frontend Development
+• Strong experience with React.js or Next.js.
+• JavaScript (ES6+) and TypeScript.
+• HTML5, CSS3, and responsive web design.
+• Experience with Tailwind CSS or other modern CSS frameworks.
+Backend Development
+• Strong experience with Node.js and backend frameworks such as NestJS or Express.js.
+• RESTful API development and integration.
+• Authentication and authorization (JWT, OAuth2).
+• nderstanding of scalable backend architecture and application security.
+
+Job Responsibilities:
+• Design, develop, and maintain scalable full-stack web applications and software solutions.
+• Build responsive, user-friendly frontend interfaces and efficient backend services.
+• Develop, integrate, and maintain RESTful APIs and third-party services.
+• Design, manage, and optimize database structures, queries, and data processing.
+• Develop and improve features for management, POS, inventory management, ordering, and other digital platforms.
+• Ensure application performance, scalability, security, and reliability.
+• Collaborate with UI/UX Designers, Product Managers, QA Engineers, and other developers to deliver business requirements.
+• Write clean, reusable, maintainable, and well-documented code following software development best practices.
+• Conduct code reviews and provide technical guidance to junior developers.
+• Identify, troubleshoot, and resolve technical issues and production bugs.
+• Participate in technical architecture discussions and recommend suitable technologies and solutions.
+• Manage software deployment, version control, and application maintenance.
+• Implement testing procedures to ensure software quality and system stability.
+• Continuously improve development processes, system performance, and application functionality.

@@ -1,0 +1,17 @@
+Job Title: Junior Developer back end developer
+Company: big corporation
+Location: Phnom Penh null
+Employment Type: Full Time
+Job Level: Fresh Graduate
+Salary: $500-$999
+
+Job Description & Responsibilities:
+Join us in an exciting startup enviroment of a local Cambodian company. We are looking for bootstrapper mentality with particular set of skills in coding. Also looking for out of the box thinking and willingness to learn. The project relates to API and Polygon Blockchain and Matic Coin. Any related skills and experience is a plus.
+Offering competitive salary during first three months probation. Then salary plus bonus afterward. Plus equity when shown competency.
+2-3 interviews total. First interview will be in person. NDA contract signed before starting.
+Must work in HQ office in Phnom Penh Sen Sok.
+
+Requirements & Qualifications:
+Java script
+Solidity
+Claude

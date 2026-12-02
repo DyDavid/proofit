@@ -1,0 +1,42 @@
+Job Title: .Net Developer
+Location: Boeng Keng Kang, Phnom Penh, Cambodia
+Employment Type: Full Time
+Job Level: Medium Level
+Years of Experience: 2 Year +
+Qualification: Bachelor
+Salary: $400 - $600
+
+Job Details & Key Requirements (Right Sidebar):
+- Category: Software Development
+- Industry: Engineering
+- Qualification: Bachelor
+- Experience: 2 Year +
+- Gender: Male/Female
+- Age: 20-30
+- Language: English — Intermediate
+- Required skills: C#, ASP.NET, SQL
+
+Job Requirements & Qualifications (Left Side / Main Body):
+• Bachelor's Degree in Computer Science, Information Technology, or related field.
+• Minimum 2+  years of experience in .NET application development.
+• Strong knowledge of: C#, ASP.NET MVC, ASP.NET Core , .NET Framework, .NET Core / .NET 8
+• Strong experience with: REST API, Web API, Entity Framework,  LINQ, Dependency Injection
+• Experience with SQL Server, Stored Procedures, Query Optimization, Database Design
+• Good understanding of:  Object-Oriented Programming (OOP), Design Patterns, SOLID Principles, Clean Architecture
+• Experience using Git.
+• Familiar with Azure DevOps or Jira.
+• Strong debugging and problem-solving skills.
+
+Job Responsibilities:
+• Design, develop, and maintain enterprise web applications using C# and .NET Framework/.NET Core/.NET 8.
+• Develop RESTful APIs and backend services.
+• Analyze business requirements and translate them into technical solutions.
+• Develop scalable, secure, and high-performance applications.
+•  Perform database design, optimization, and stored procedure development.
+• Integrate applications with third-party systems and APIs.
+• Review code and mentor junior developers.
+• Troubleshoot production issues and provide timely resolutions.
+• Participate in Agile/Scrum development activities.
+• Prepare technical documentation and deployment guides.
+• Ensure coding standards and best practices are followed.
+• Support system testing, UAT, deployment, and post-production support.
