@@ -18,7 +18,42 @@ const apiBaseUrl = (
   process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:8000"
 ).replace(/\/+$/, "");
 
+const isDev = process.env.NODE_ENV !== "production";
+
+// Third-party origins the browser legitimately talks to: Supabase (auth, REST,
+// realtime) and Cloudflare Turnstile (script + challenge iframe). Everything
+// else is same-origin, since /api/* is proxied (see rewrites below).
+// 'unsafe-inline' on script-src is required for Next's inline bootstrap and
+// the JSON-LD block; moving to per-request nonces would force dynamic
+// rendering of every page.
+const contentSecurityPolicy = [
+  "default-src 'self'",
+  `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ""} https://challenges.cloudflare.com`,
+  "style-src 'self' 'unsafe-inline'",
+  "img-src 'self' data: blob: https:",
+  "font-src 'self' data:",
+  `connect-src 'self' https://*.supabase.co wss://*.supabase.co https://challenges.cloudflare.com${isDev ? " http://localhost:* ws://localhost:*" : ""}`,
+  "frame-src https://challenges.cloudflare.com",
+  "frame-ancestors 'self'",
+  "object-src 'none'",
+  "base-uri 'self'",
+  "form-action 'self'",
+].join("; ");
+
+const securityHeaders = [
+  { key: "Content-Security-Policy", value: contentSecurityPolicy },
+  { key: "X-Frame-Options", value: "SAMEORIGIN" },
+  { key: "X-Content-Type-Options", value: "nosniff" },
+  { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+  {
+    key: "Permissions-Policy",
+    value: "camera=(), microphone=(), geolocation=()",
+  },
+];
+
 const nextConfig: NextConfig = {
+  poweredByHeader: false,
+
   // Emits .next/standalone: a self-contained server.js plus only the
   // node_modules actually reachable at runtime. Required by web/Dockerfile's
   // runner stage, which powers `docker compose up` and the offline laptop
@@ -45,6 +80,10 @@ const nextConfig: NextConfig = {
       "http://localhost:3001",
     NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION:
       process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION || "",
+  },
+
+  async headers() {
+    return [{ source: "/:path*", headers: securityHeaders }];
   },
 
   async rewrites() {
